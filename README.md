@@ -1,3 +1,1 @@
-# Yeni Proje
-# gueERP
 # GurErp
